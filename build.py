@@ -237,6 +237,7 @@ DOC_PAGES = [
         url="/types/",
         file="types.md",
         crumb="四种机型对比",
+        faq="self",
         related=[
             ("激光打标机完全指南", "/guide/"),
             ("应用场景与行业", "/applications/"),
