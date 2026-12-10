@@ -248,6 +248,7 @@ DOC_PAGES = [
         url="/applications/",
         file="applications.md",
         crumb="应用场景与行业",
+        faq="self",
         related=[
             ("四种机型对比", "/types/"),
             ("激光打标机完全指南", "/guide/"),
